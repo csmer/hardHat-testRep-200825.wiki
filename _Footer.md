@@ -1,12 +1,5 @@
 Project Proposal
 Project Name: E-Commerce/Online Marketplace Clothing Website
-Project Lead: Micah Mercado
-Project Team (Hard Hats) members:
-1. David Andrade
-2. Luis Berber
-3. Harpreet Ghag
-4. Joshua Mendoza
-5. Micah Mercado
 Project Start Date: 09/03/2020
 Project Tentative completion date: 11/26/2020 
  
