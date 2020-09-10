@@ -1,6 +1,9 @@
 Project Proposal
+
 Project Name: E-Commerce/Online Marketplace Clothing Website
+
 Project Start Date: 09/03/2020
+
 Project Tentative completion date: 11/26/2020 
  
 Project Description: 
